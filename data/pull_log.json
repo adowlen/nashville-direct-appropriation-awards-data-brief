@@ -1,0 +1,15 @@
+{
+  "source_dataset": "Direct_Appropriation_Awards_view (Metropolitan Government of Nashville and Davidson County, ArcGIS FeatureServer table 0)",
+  "service_url": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/ArcGIS/rest/services/Direct_Appropriation_Awards_view/FeatureServer/0",
+  "query_url": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/ArcGIS/rest/services/Direct_Appropriation_Awards_view/FeatureServer/0/query?where=1=1&outFields=*&f=json",
+  "pull_date": "2026-12-28",
+  "server_count": 268,
+  "pulled_records": 268,
+  "fields": [
+    "OBJECTID",
+    "Fiscal_Year_Ending",
+    "Grantee_Name",
+    "Amount",
+    "Description_of_Service"
+  ]
+}

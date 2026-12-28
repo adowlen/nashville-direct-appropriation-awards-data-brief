@@ -1,0 +1,2416 @@
+{
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "an alternate facility that is accessible and convenient for Davidson County residents to relinquish pets for rehoming"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 2,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2010",
+        "Amount": 300000,
+        "Description_of_Service": "business support and enhancement services in Davidson County and Middle Tennessee"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 3,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": "community-wide collaboration in support of Metro Nashville Public School's strategic plan to improve student achievement"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 4,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 764900,
+        "Description_of_Service": "cost-effectuve transportation services to commuters"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 5,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 100000,
+        "Description_of_Service": "education programs for children and their families"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 6,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Metropolitan Educational Access Corporation",
+        "Amount": 51800,
+        "Description_of_Service": "educational and arts-based programming to complement and support educational and artistic opportunities in Nashville"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 7,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 40000,
+        "Description_of_Service": "educational, professional, and cultural exchange programs, events and educational activities to promote world peace, cultural understanding, and tolerance"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 8,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Country Music Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "exhibitions, programs, and research dedicated to preserving and teaching the history of country music"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 9,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "musical performance and educational programs"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 10,
+        "Fiscal_Year_Ending": 2009,
+        "Grantee_Name": "Nashville Sports Council, Inc.",
+        "Amount": 100000,
+        "Description_of_Service": "services that attract and promote professional and  amateur sporting events in the region"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 11,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "an alternate facility that is accessible and convenient for Davidson County residents to relinquish pets for rehoming"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 12,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2010",
+        "Amount": 300000,
+        "Description_of_Service": "business support and enhancement services in Davidson County and Middle Tennessee"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 13,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1164900,
+        "Description_of_Service": "choices and alternatives for communters on how they commute to work each day and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 14,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": "community-wide collaboration in support of school success, children's health, and the success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 15,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 40000,
+        "Description_of_Service": "educational, professional, and cultural exchange programs, events and educational activities to promote world peace, cultural understanding, and tolerance"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 16,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Country Music Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "exhibitions, programs, and research dedicated to preserving and teaching the history of country music"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 17,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "interactive education inspiring visitors of all ages to learn about science, technology, engineering, math and health"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 18,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "musical performance and educational programs"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 19,
+        "Fiscal_Year_Ending": 2010,
+        "Grantee_Name": "Nashville Sports Council, Inc.",
+        "Amount": 100000,
+        "Description_of_Service": "services that attract and promote professional and  amateur sporting events in the region"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 20,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Middle Tennessee eHealth Connect",
+        "Amount": 500000,
+        "Description_of_Service": "The goal of MTeHC is to electronically connect area hospitals, clinics, and physician offices throughout Davidson County, to exchange pertinent healthcare information in a secure and cost effective manner."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 21,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "an alternate facility that is accessible and convenient for Davidson County residents to relinquish pets for rehoming"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 22,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2010",
+        "Amount": 300000,
+        "Description_of_Service": "business support and recuirtment resources in Davidson County and Middle Tennessee to foster the region's economic potential and prosperity"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 23,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1641000,
+        "Description_of_Service": "choices and alternatives for communters on how they commute to work each day and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 24,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": "community-wide collaboration in support of school success, children's health, and the success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 25,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 40000,
+        "Description_of_Service": "educational, professional, and cultural exchange programs, events and educational activities to promote world peace, cultural understanding, and tolerance"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 26,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Country Music Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "exhibitions, programs, and research dedicated to preserving and teaching the history of country music"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 27,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Nashville Area Chamber of Commerce",
+        "Amount": 50000,
+        "Description_of_Service": "facilitating community leadership to create economic prosperity"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 28,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "The Nashville Chamber Public Benefit Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "identifying problems and creating workable solutions in the areas of poverty, homelessness and workforce development by coordinating cooperative efforts with business, government, community leaders, non-profits and other entities"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 29,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "interactive education inspiring visitors of all ages to learn about science, technology, engineering, math and health"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 30,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "musical performance and educational programs"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 31,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Tennessee State University Foundation",
+        "Amount": 50000,
+        "Description_of_Service": "promotion and support of literary, scientific, educational, scholarship, research, charitable and development purposes and goals at Tennessee State University"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 32,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Americana Music Association",
+        "Amount": 40000,
+        "Description_of_Service": "providing a forum for the advocacy of Americana music and to promote public awareness of the genre to support the creative and economic viability of professionals in this field."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 33,
+        "Fiscal_Year_Ending": 2011,
+        "Grantee_Name": "Nashville Sports Council, Inc.",
+        "Amount": 125000,
+        "Description_of_Service": "services that attract and promote professional and amateur sporting events in the region"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 34,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "activities designed to increase the public understanding of science and technology"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 35,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 300000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through employer recruitment, retention, and expansion efforts"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 36,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "an alternate facility that is accessible and convenient for Davidson County residents to relinquish pets for rehoming"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 37,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "The Nashville Chamber Public Benefit Foundation",
+        "Amount": 25000,
+        "Description_of_Service": "assistance in identifying problems and creating workable solutions in the areas of poverty, homelessness and workforce development"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 38,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 40000,
+        "Description_of_Service": "educational, professional, and cultural exchange programs, events and educational activities to promote world peace, cultural understanding, and tolerance"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 39,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1635700,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 40,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "programs to educate, engage and enrich people of all ages through music"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 41,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Tennessee State University Foundation",
+        "Amount": 50000,
+        "Description_of_Service": "promotion and support of literary, scientific, educational, scholarship, research, charitable and development purposes and goals at Tennessee State University"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 42,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Middle Tennessee eHealth Connect",
+        "Amount": 250000,
+        "Description_of_Service": "services that electronically connect area hospitals, clinics, and physician offices throughout Nashville-Davidson County to exchange pertinent healthcare information in a secure and cost effective manner"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 43,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Nashville Area Chamber of Commerce",
+        "Amount": 100000,
+        "Description_of_Service": "services that foster the growth of the music industry by supporting existing, start-up or relocating music industry businesses and pursuing music-related visitor and convention business"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 44,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Nashville Sports Council, Inc.",
+        "Amount": 125000,
+        "Description_of_Service": "services to attract and promote professional and amateur sporting events to positively impact the economy and quality of life of the Greater Nashville area"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 45,
+        "Fiscal_Year_Ending": 2012,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": "to provide community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 46,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 47,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "achieving the highest standard for excellence in musical performance and educational programming, while engaging the community, enriching audiences, and shaping cultural life"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 48,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Nashville Area Chamber of Commerce",
+        "Amount": 100000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 49,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 300000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 50,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "an alternate facility that is accessible and convenient for Davidson County residents to relinquish pets for rehoming"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 51,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 200000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to accelerate business creation and growth"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 52,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 40000,
+        "Description_of_Service": "educational, professional, and cultural exchange programs, events and educational activities to promote world peace, cultural understanding, and tolerance"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 53,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1655700,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 54,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Tennessee State University Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "promotion and support of Tennessee State University activities"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 55,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "providing activities designed to ignite curiosity and inspire the lifelong discovery of science"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 56,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Conexion Americas",
+        "Amount": 100000,
+        "Description_of_Service": "services that assist Latino families assimilate into life in Middle Tennessee through programs focused on Social, Economic and Civil Integration"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 57,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "The Ladies' Hermitage Association",
+        "Amount": 100000,
+        "Description_of_Service": "the preservation of the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of Jackson"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 58,
+        "Fiscal_Year_Ending": 2013,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 137300,
+        "Description_of_Service": "the Victim Offender Reconciliation Program (VORP) - mediation programs conducted in Court settings"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 59,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 60,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "achieving the highest standard for excellence in musical performance and educational programming, while engaging the community, enriching audiences, and shaping cultural life"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 61,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 300000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 62,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 200000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to accelerate business creation and growth"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 63,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 40000,
+        "Description_of_Service": "educational, professional, and cultural exchange programs, events and educational activities to promote world peace, cultural understanding, and tolerance"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 64,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Jefferson Street United Merchants Partnership (JUMP)",
+        "Amount": 150000,
+        "Description_of_Service": "JUMP is a full service organization that serves Jefferson Street and the surrounding community through advaocacy, commerce and development that respects its culture and heritage."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 65,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1655700,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 66,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Tennessee State University Foundation",
+        "Amount": 50000,
+        "Description_of_Service": "promotion and support of Tennessee State University activities"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 67,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "providing activities designed to ignite curiosity and inspire the lifelong discovery of science"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 68,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "serves for finding responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 69,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Conexion Americas",
+        "Amount": 100000,
+        "Description_of_Service": "services that assist Latino families assimilate into life in Middle Tennessee through programs focused on Social, Economic and Civil Integration"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 70,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Oasis Center",
+        "Amount": 30000,
+        "Description_of_Service": "services that help youth grow, thrive and create positive change in their lives and in our community.  Oasis Center provides these three primary program areas: Crisis and Residential Services, Youth Engagement & Action, and Oasis College Connection"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 71,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "The Ladies' Hermitage Association",
+        "Amount": 100000,
+        "Description_of_Service": "the preservation of the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of Jackson"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 72,
+        "Fiscal_Year_Ending": 2014,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 140000,
+        "Description_of_Service": "the Victim Offender Reconciliation Program (VORP) - mediation programs conducted in Court settings"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 73,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "providing activities designed to ignite curiosity and inspire the lifelong discovery of science."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 74,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "achieving the highest standard for excellence in musical performance and educational programming, while engaging the community, enriching audiences, and shaping cultural life"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 75,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1655700,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 76,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 60000,
+        "Description_of_Service": "educational, professional, and cultural exchange programs, events and educational activities to promote world peace, cultural understanding, and tolerance"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 77,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Tennessee State University Foundation",
+        "Amount": 50000,
+        "Description_of_Service": "promotion and support of Tennessee State University activities"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 78,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 200000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to accelerate business creation and growth"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 79,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Conexion Americas",
+        "Amount": 100000,
+        "Description_of_Service": "services that assist Latino families realize their aspirations for social and economic advancement by promoting their integration into all aspects of life in Middle Tennessee."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 80,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Jefferson Street United Merchants Partnership (JUMP)",
+        "Amount": 300000,
+        "Description_of_Service": "JUMP is a full service organization that serves Jefferson Street and the surrounding community through advocacy, commerce and development that respects its culture and heritage."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 81,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "The Next Door, Inc.",
+        "Amount": 100000,
+        "Description_of_Service": "is dedicated to equipping women to develop lives of wholeness and hope"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 82,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 100000,
+        "Description_of_Service": "elevate the quality of Nashville's built environment and to promote public participation in the creation of a more beautiful and functional city for all."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 83,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "In Full Motion, Inc.",
+        "Amount": 30000,
+        "Description_of_Service": "provides assistance to inner-city at risk youth in achieving the goal of becoming a productive citizen, while empowering these young people with the necessary tools to be successful."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 84,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 85,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 300000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 86,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "is for the provision of finding responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals,"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 87,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 140000,
+        "Description_of_Service": "NCRC uses qualified volunteer mediators to provide mediation programs (including Victim-Offender Mediation for Adults and Juveniles, among other programs) to residents of Metro Nashville-Davidson County as referred by General Sessions Civil, Criminal, and Juvenile Court, as well as community mediations (from outside the court system) requested by low-income residents of Metro Nashville-Davidson County."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 88,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Nashville Education Community & Arts TV",
+        "Amount": 50000,
+        "Description_of_Service": "Provide arts, education, and community television programming to Nashville community; to teach persons interested how to produce a TV show do it, provide them resources, and assist them to broadcast the shows."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 89,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "The Ladies' Hermitage Association",
+        "Amount": 100000,
+        "Description_of_Service": "support efforts to preserve the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of President Andrew Jackson"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 90,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "Oasis Center, Inc.",
+        "Amount": 30000,
+        "Description_of_Service": "that help youth grow, thrive and create positive change in their lives and in our community.  Oasis Center provides these three primary program areas: Crisis and Residential Services, Youth Engagement & Action, and Oasis College Connection"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 91,
+        "Fiscal_Year_Ending": 2015,
+        "Grantee_Name": "NashvilleAchieves",
+        "Amount": 500000,
+        "Description_of_Service": "tnAchieves offers last dollar scholarships along with mentoring program in 26 counties in Tennessee with the hope to provide first-generation, low income students the opportunity to pursue an education beyond high school."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 92,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 150000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 93,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 375000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 94,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1820200,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 95,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 250000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to accelerate business creation and growth"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 96,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Nashville Ballet",
+        "Amount": 200000,
+        "Description_of_Service": "create, perform, teach and promote dance as an essential and inspiring element of our community."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 97,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 100000,
+        "Description_of_Service": "elevate the quality of Nashville's built environment and to promote public participation in the creation of a more beautiful and functional city for all."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 98,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "The Community Foundation of Middle Tennessee, Inc.",
+        "Amount": 100000,
+        "Description_of_Service": "help Nashville households without access to broad band service realize the full potential of the digital broadband age, and obtain this benefit through an efficient and well-run program respectful of user dignity and the public/private resources"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 99,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspires, entertains, and educates through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming, while engaging the community, enriching audiences, and shaping cultural life."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 100,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Nashville Technology Council",
+        "Amount": 75000,
+        "Description_of_Service": "is dedicated to invest in building the pathways for future technology professionals by developing problem solvers and creative thinkers."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 101,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Jefferson Street United Merchants Partnership (JUMP)",
+        "Amount": 300000,
+        "Description_of_Service": "JUMP is a full service organization that serves Jefferson Street and the surrounding community through advocacy, commerce and development that respects its culture and heritage."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 102,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 140000,
+        "Description_of_Service": "NCRC uses qualified volunteer mediators to provide mediation programs (including Victim-Offender Mediation for Adults and Juveniles, among other programs) to residents of Metro Nashville-Davidson County as referred by General Sessions Civil, Criminal, and"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 103,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "providing activities designed to ignite curiosity and inspire the lifelong discovery of science."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 104,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "The Next Door, Inc.",
+        "Amount": 100000,
+        "Description_of_Service": "services to equip women impacted by addiction, mental illness, trauma and/or incarceration to develop lives of wholeness and hope"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 105,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 106,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Andrew Jackson Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "services to preserve the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of President Andrew Jackson"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 107,
+        "Fiscal_Year_Ending": 2016,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 60000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 108,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 375000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 109,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1820200,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 110,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Thistle Farms",
+        "Amount": 300000,
+        "Description_of_Service": "committed to help women healing from trafficking, prostitution, and addiction through education,  training and employment activities"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 111,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 250000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to accelerate business creation and growth"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 112,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 125000,
+        "Description_of_Service": "elevate the quality of Nashville's built environment and to promote public participation in the creation of a more beautiful and functional city for all."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 113,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 250000,
+        "Description_of_Service": "ensuring a citywide strategy is in place that puts Nashville on a clear pathway to increasing third grade literacy."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 114,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Nashville Education Community & Arts TV",
+        "Amount": 50000,
+        "Description_of_Service": "exposes viewers to arts and education programming and teaches people who want to have a TV show how to do it, welcomes them as members to use NECAT studio and cameras, and broadcast the shows they create on one of the three TV channels: arts, education, a"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 115,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspires, entertains, and educates through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural life."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 116,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 140000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 117,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Plant the Seed Garden Program",
+        "Amount": 50000,
+        "Description_of_Service": "provides educational program that shapes community and school gardens into outdoor classrooms to educate and empower under-resourced young people"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 118,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 119,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 80000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 120,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "The Community Foundation of Middle Tennessee, Inc.",
+        "Amount": 100000,
+        "Description_of_Service": "through the Nashville Digital Inclusion Fund seeks to help youth, New Americans, unemployed or underemployed Nashvillians, seniors, and the medically fragile, by providing these families and individuals the tools they need to succeed in education, employm"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 121,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 150000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 122,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "providing activities open every mind  to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 123,
+        "Fiscal_Year_Ending": 2017,
+        "Grantee_Name": "Andrew Jackson Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "services to preserve the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of President Andrew Jackson"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 124,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 200000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 125,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 150000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 126,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Andrew Jackson Foundation",
+        "Amount": 135000,
+        "Description_of_Service": "services to preserve the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of President Andrew Jackson"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 127,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "FiftyFoward",
+        "Amount": 150000,
+        "Description_of_Service": "services to enrich the lives of adults ages 50+ by providing pathways to health, well-being and lifelong learning"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 128,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "In Full Motion, Inc.",
+        "Amount": 250000,
+        "Description_of_Service": "provides assistance to inner-city at risk youth in achieving the goal of becoming a productive citizen, while empowering these young people with the necessary tools to be successful."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 129,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 350000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 130,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 125000,
+        "Description_of_Service": "elevate the quality of Nashville's built environment and to promote public participation in the creation of a more beautiful and functional city for all."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 131,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 140000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 132,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Nashville Education Community & Arts TV",
+        "Amount": 50000,
+        "Description_of_Service": "exposing viewers to arts and education programming and teaches people who want to have a TV show how to do it, welcomes them as members to use NECAT studio and cameras, and broadcast the shows they create on one of the three TV channels: arts, education, and community access."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 133,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 134,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 275000,
+        "Description_of_Service": "ensuring a citywide strategy is in place that puts Nashville on a clear pathway to increasing third grade literacy"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 135,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural life."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 136,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Plant the Seed Garden Program",
+        "Amount": 50000,
+        "Description_of_Service": "provides educational program that shapes community and school gardens into outdoor classrooms to educate and empower under-resourced young people"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 137,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1820200,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 138,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Second Harvest Food Bank of Middle TN",
+        "Amount": 200000,
+        "Description_of_Service": "feeding hungry people and working to solve hunger issues in the community we serve"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 139,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 140000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 140,
+        "Fiscal_Year_Ending": 2018,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 125000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to create, launch and grow companies"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 141,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 175000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 142,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 150000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 143,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Andrew Jackson Foundation",
+        "Amount": 125000,
+        "Description_of_Service": "services to preserve the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of President Andrew Jackson"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 144,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Boys & Girls Clubs of Middle Tennessee",
+        "Amount": 29900,
+        "Description_of_Service": "services to enable all young people especially those who need us most, to reach their full potential as productive, caring, and responsible citizens"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 145,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Educational Equal Opportunity Group, Inc.",
+        "Amount": 5000,
+        "Description_of_Service": "to invest in students, create meaningful experiences and provide positive pathways for success to improve the students\u2019 quality of life."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 146,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "FiftyFoward",
+        "Amount": 125000,
+        "Description_of_Service": "services to enrich the lives of adults ages 50+ by providing pathways to health, well-being and lifelong learning"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 147,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "In Full Motion, Inc.",
+        "Amount": 250000,
+        "Description_of_Service": "provides assistance to inner-city at risk youth in achieving the goal of becoming a productive citizen, while empowering these young people with the necessary tools to be successful."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 148,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Legal Aid Society of Middle TN & The Cumberlands",
+        "Amount": 169000,
+        "Description_of_Service": "is for the provision of free legal assistance to residents in Davidson County who are domestic violence victims"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 149,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 350000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 150,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Area Hispanic Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": "is to foster cultural appreciation, educational, social and economic  advancement, and business success and to create access to higher education and  entrepreneurial opportunities for our growing youth and adult Hispanic  populations in Tennessee"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 151,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Black Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": "to empower and encourage prosperity for African-American businesses in the Greater Nashville Area to Connect, Learn, Grow, and Prosper."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 152,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 125000,
+        "Description_of_Service": "elevate the quality of Nashville's built environment and to promote public participation in the creation of a more beautiful and functional city for all."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 153,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 140000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 154,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Education Community & Arts TV",
+        "Amount": 50000,
+        "Description_of_Service": "exposing viewers to arts and education programming and teaches people who want to have a TV show how to do it, welcomes them as members to use NECAT studio and cameras, and broadcast the shows they create on one of the three TV channels: arts, education, and community access"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 155,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 156,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville LGBT Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": "advancing common business interests, economic growth, and equality in the workplace by providing education, networking, and community building programs and opportunities for the LGBT community"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 157,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 275000,
+        "Description_of_Service": "ensuring a citywide strategy is in place that puts Nashville on a clear pathway to increasing third grade literacy"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 158,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural life"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 159,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Plant the Seed",
+        "Amount": 50000,
+        "Description_of_Service": "provides educational program that shapes community and school gardens into outdoor classrooms to educate and empower under-resourced young people"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 160,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1820200,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 161,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Second Harvest Food Bank of Middle TN",
+        "Amount": 200000,
+        "Description_of_Service": "feeding hungry people and working to solve hunger issues in the community we serve"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 162,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 80000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 163,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Tennessee Latin American Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": "to provides leadership and resources to members and partners by creating enhanced economic and educational opportunities to connect the Latino business community with greater Tennessee and beyond"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 164,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "Tennessee State University (TSU) Foundation",
+        "Amount": 50000,
+        "Description_of_Service": "the promotion and support of Tennessee State University activities"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 165,
+        "Fiscal_Year_Ending": 2019,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 125000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to create, launch and grow companies"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 166,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 175000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 167,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 150000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 168,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Andrew Jackson Foundation",
+        "Amount": 125000,
+        "Description_of_Service": "services to preserve the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of President Andrew Jackson"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 169,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Bridgeway Connections",
+        "Amount": 10000,
+        "Description_of_Service": "helping our neighbors through crisis by guiding them to self-sufficiency."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 170,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "FiftyForward",
+        "Amount": 125000,
+        "Description_of_Service": "services to enrich the lives of adults ages 50+ by providing pathways to health, well-being and lifelong learning"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 171,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "In Full Motion, Inc.",
+        "Amount": 250000,
+        "Description_of_Service": "provides assistance to inner-city at risk youth in achieving the goal of becoming a productive citizen, while empowering these young people with the necessary tools to be successful."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 172,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 350000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 173,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Area Hispanic Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": "is to foster cultural appreciation, educational, social and economic  advancement, and business success and to create access to higher education and  entrepreneurial opportunities for our growing youth and adult Hispanic  populations in Tennessee"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 174,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Black Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": "to empower and encourage prosperity for African-American businesses in the Greater Nashville Area to Connect, Learn, Grow, and Prosper."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 175,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Business Incubation Center",
+        "Amount": 100000,
+        "Description_of_Service": "to cultivate the growth and development of small businesses through one-on-one support, mentoring, programs, and classes."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 176,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 125000,
+        "Description_of_Service": "elevate the quality of Nashville's built environment and to promote public participation in the creation of a more beautiful and functional city for all."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 177,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 120000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 178,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 179,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville LGBT Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": "advancing common business interests, economic growth, and equality in the workplace by providing education, networking, and community building programs and opportunities for the LGBT community"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 180,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 275000,
+        "Description_of_Service": "ensuring a citywide strategy is in place that puts Nashville on a clear pathway to increasing third grade literacy"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 181,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural life"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 182,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1820200,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 183,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Second Harvest Food Bank of Middle TN",
+        "Amount": 200000,
+        "Description_of_Service": "feeding hungry people and working to solve hunger issues in the community we serve"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 184,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Sexual Assault Center",
+        "Amount": 100000,
+        "Description_of_Service": "provides therapy, advocate services and prevention programs to survivors of sexual abuse and sexual violence."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 185,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 80000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 186,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "St Thomas Health Foundation for Safety Net Consortium of Middle Tennessee",
+        "Amount": 25000,
+        "Description_of_Service": "is to make Middle Tennessee Healthier by bringing together health care providers, public sector agencies, academia, and community-based organizations to advocate, build capacity, and coordinate efforts to improve the health of the medically underserved."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 187,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Tennessee Immigrant & Refugee Rights Coalition (TIRRC)",
+        "Amount": 50000,
+        "Description_of_Service": "community organizing community and leadership development to utilize an empowerment model of service delivery that provides immigrants with the resources and tools needed to overcome immediate barriers, connect with leadership development opportunities, and engage in designing and executing campaigns that remove systemic barriers to immigrant integration"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 188,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Tennessee Justice for Our Neighbors",
+        "Amount": 50000,
+        "Description_of_Service": "provides free or sliding scale immigration legal services to Nashville newcomers"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 189,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Tennessee Latin American Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": "to provides leadership and resources to members and partners by creating enhanced economic and educational opportunities to connect the Latino business community with greater Tennessee and beyond"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 190,
+        "Fiscal_Year_Ending": 2020,
+        "Grantee_Name": "Tennessee State University (TSU) Foundation",
+        "Amount": 50000,
+        "Description_of_Service": "the promotion and support of Tennessee State University activities"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 191,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 75000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 192,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 150000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 193,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 175000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 194,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Area Hispanic Chamber of Commerce Foundation",
+        "Amount": 25000,
+        "Description_of_Service": "is to foster cultural appreciation, educational, social and economic  advancement, and business success and to create access to higher education and  entrepreneurial opportunities for our growing youth and adult Hispanic  populations in Tennessee"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 195,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Black Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": ""
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 196,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Business Incubation Center",
+        "Amount": 90000,
+        "Description_of_Service": "to cultivate the growth and development of small businesses through one-on-one support, mentoring, programs, and classes."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 197,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 75000,
+        "Description_of_Service": "elevate the quality of Nashville's built environment and to promote public participation in the creation of a more beautiful and functional city for all."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 198,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 83500,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 199,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 200,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville LGBT Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": ""
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 201,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 137500,
+        "Description_of_Service": "ensuring a citywide strategy is in place that puts Nashville on a clear pathway to increasing third grade literacy"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 202,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural li"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 203,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 820200,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 204,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 40000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 205,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Tennessee Latin American Chamber of Commerce",
+        "Amount": 25000,
+        "Description_of_Service": ""
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 206,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "Tennessee State University (TSU) Foundation",
+        "Amount": 50000,
+        "Description_of_Service": ""
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 207,
+        "Fiscal_Year_Ending": 2021,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 75000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to create, launch and grow companies"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 208,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 125000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 209,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 150000,
+        "Description_of_Service": "a community-wide collaboration in support of school success, children\u2019s health, and success of the community as a whole"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 210,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2020",
+        "Amount": 175000,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 211,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Nashville Business Incubation Center",
+        "Amount": 90000,
+        "Description_of_Service": "to cultivate the growth and development of small businesses through one-on-one support, mentoring, programs, and classes."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 212,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 54000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 213,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 214,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 137500,
+        "Description_of_Service": "ensuring a citywide strategy is in place that puts Nashville on a clear pathway to increasing third grade literacy"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 215,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural li"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 216,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1820200,
+        "Description_of_Service": "offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 217,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 40000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 218,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 75000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to create, launch and grow companies"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 219,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Legal Aid Society of Middle TN",
+        "Amount": 169000,
+        "Description_of_Service": "The oversight for these Direct Appropriations were assigned to the Office of Family Safety"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 220,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Mental Health Co-op",
+        "Amount": 2508000,
+        "Description_of_Service": "The oversight for these Direct Appropriations were assigned to the Health Department"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 221,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 125000,
+        "Description_of_Service": "The oversight for these Direct Appropriations were assigned to the Planning Commission"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 222,
+        "Fiscal_Year_Ending": 2022,
+        "Grantee_Name": "YWCA of Nashville and Middle TN",
+        "Amount": 275000,
+        "Description_of_Service": "The oversight for these Direct Appropriations were assigned to the Office of Family Safety"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 223,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 125000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 224,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Legal Aid Society of Middle TN",
+        "Amount": 169000,
+        "Description_of_Service": "The oversight for these Direct Appropriations were assigned to the Office of Family Safety"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 225,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Nashville Area Chamber of Commerce Partnership 2030",
+        "Amount": 76300,
+        "Description_of_Service": "activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 226,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Nashville Business Incubation Center",
+        "Amount": 90000,
+        "Description_of_Service": "to cultivate the growth and development of small businesses through one-on-one support, mentoring, programs, and classes"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 227,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Nashville Civic Design Center",
+        "Amount": 125000,
+        "Description_of_Service": "The oversight for these Direct Appropriations were assigned to the Planning Commission"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 228,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 59000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 229,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 230,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community,enriching audiences, and shaping cultural life"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 231,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1820200,
+        "Description_of_Service": "citizens of Middle Tennessee choices and alternatives on how to commute to work each day and to coordinate local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 232,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Room In The Inn",
+        "Amount": 450000,
+        "Description_of_Service": "The oversight for these Direct Appropriations were assigned to Social Services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 233,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 70000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 234,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "The Nashville Entrepreneur Center",
+        "Amount": 75000,
+        "Description_of_Service": "connecting entrepreneurs with critical resources to create, launch and grow companies"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 235,
+        "Fiscal_Year_Ending": 2023,
+        "Grantee_Name": "YWCA of Nashville and Middle TN",
+        "Amount": 275000,
+        "Description_of_Service": "The oversight for these Direct Appropriations were assigned to the Office of Family Safety"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 236,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 125000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 237,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": ""
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 238,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 110000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 239,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 240,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 100000,
+        "Description_of_Service": ""
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 241,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Nashville State Community College Foundation",
+        "Amount": 750000,
+        "Description_of_Service": "is for the provision of Nashville GRAD,"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 242,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural li"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 243,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Neighbor 2 Neighbor",
+        "Amount": 60000,
+        "Description_of_Service": "provide residents and neghborhood organizations with tools to improve the quality of life within the neighborhood"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 244,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Pencil Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "links community resources to Metro Nashville Public Schools (MNPS) to help young people achieve academic success and prepare for life."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 245,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 1820200,
+        "Description_of_Service": "citizens of Middle Tennessee choices and alternatives on how to commute to work each day and to coordinate local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 246,
+        "Fiscal_Year_Ending": 2024,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 95000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 247,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 75000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 248,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 50000,
+        "Description_of_Service": " to ensure that all Metro Nashville Public Schools students meet their unique potential bye mobilizing strategic partners to challenge and address systemic barriers in order to equitably impact the growth, development and academic achievement of each Metr"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 249,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 110000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 250,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 251,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "focuses on identifying challenges and advancing evidence-based solutions so all children can thrive in Nashville's public schools."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 252,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Nashville State Community College Foundation",
+        "Amount": 750000,
+        "Description_of_Service": "to provide quality education, remove financial barriers, and empower students at Nashville State to achieve their goals by ensuring that every student who enrolls at Nashville State has access to a comprehensive system of supportive resources that removes"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 253,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural li"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 254,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Neighbor 2 Neighbor",
+        "Amount": 15000,
+        "Description_of_Service": "provide residents and neghborhood organizations with tools to improve the quality of life within the neighborhood"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 255,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Pencil Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "links community resources to Metro Nashville Public Schools (MNPS) to help young people achieve academic success and prepare for life."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 256,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 2192000,
+        "Description_of_Service": "citizens of Middle Tennessee choices and alternatives on how to commute to work each day and to coordinate local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 257,
+        "Fiscal_Year_Ending": 2025,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 95000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 258,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Adventure Science Center",
+        "Amount": 50000,
+        "Description_of_Service": "providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 259,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Alignment Nashville",
+        "Amount": 100000,
+        "Description_of_Service": " to ensure that all Metro Nashville Public Schools students meet their unique potential bye mobilizing strategic partners to challenge and address systemic barriers in order to equitably impact the growth, development and academic achievement of each Metr"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 260,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Nashville Conflict Resolution Center",
+        "Amount": 110000,
+        "Description_of_Service": "NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 261,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Nashville Humane Association",
+        "Amount": 12500,
+        "Description_of_Service": "services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 262,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Nashville Public Education Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "focuses on identifying challenges and advancing evidence-based solutions so all children can thrive in Nashville's public schools."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 263,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Nashville State Community College Foundation",
+        "Amount": 750000,
+        "Description_of_Service": "to provide quality education, remove financial barriers, and empower students at Nashville State to achieve their goals by ensuring that every student who enrolls at Nashville State has access to a comprehensive system of supportive resources that removes"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 264,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Nashville Symphony Association",
+        "Amount": 15000,
+        "Description_of_Service": "inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural li"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 265,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Neighbor 2 Neighbor",
+        "Amount": 25000,
+        "Description_of_Service": "provide residents and neghborhood organizations with tools to improve the quality of life within the neighborhood"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 266,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Pencil Foundation",
+        "Amount": 100000,
+        "Description_of_Service": "links community resources to Metro Nashville Public Schools (MNPS) to help young people achieve academic success and prepare for life."
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 267,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Regional Transportation Authority",
+        "Amount": 2192000,
+        "Description_of_Service": "citizens of Middle Tennessee choices and alternatives on how to commute to work each day and to coordinate local regional transportation services"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 268,
+        "Fiscal_Year_Ending": 2026,
+        "Grantee_Name": "Sister Cities of Nashville",
+        "Amount": 95000,
+        "Description_of_Service": "services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time"
+      }
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "total_records": 268,
+  "total_amount_dollars": 62256200.0,
+  "fiscal_year_range": [
+    2009,
+    2026
+  ],
+  "by_fiscal_year": [
+    {
+      "fiscal_year_ending": 2009,
+      "records": 10,
+      "dollars": 1584200.0,
+      "share_of_dollars_pct_derived": 2.54,
+      "distinct_grantees_as_recorded": 10
+    },
+    {
+      "fiscal_year_ending": 2010,
+      "records": 9,
+      "dollars": 2032400.0,
+      "share_of_dollars_pct_derived": 3.26,
+      "distinct_grantees_as_recorded": 9
+    },
+    {
+      "fiscal_year_ending": 2011,
+      "records": 14,
+      "dollars": 3273500.0,
+      "share_of_dollars_pct_derived": 5.26,
+      "distinct_grantees_as_recorded": 14
+    },
+    {
+      "fiscal_year_ending": 2012,
+      "records": 12,
+      "dollars": 2853200.0,
+      "share_of_dollars_pct_derived": 4.58,
+      "distinct_grantees_as_recorded": 12
+    },
+    {
+      "fiscal_year_ending": 2013,
+      "records": 13,
+      "dollars": 3060500.0,
+      "share_of_dollars_pct_derived": 4.92,
+      "distinct_grantees_as_recorded": 13
+    },
+    {
+      "fiscal_year_ending": 2014,
+      "records": 14,
+      "dollars": 3093200.0,
+      "share_of_dollars_pct_derived": 4.97,
+      "distinct_grantees_as_recorded": 14
+    },
+    {
+      "fiscal_year_ending": 2015,
+      "records": 19,
+      "dollars": 4043200.0,
+      "share_of_dollars_pct_derived": 6.49,
+      "distinct_grantees_as_recorded": 19
+    },
+    {
+      "fiscal_year_ending": 2016,
+      "records": 16,
+      "dollars": 3997700.0,
+      "share_of_dollars_pct_derived": 6.42,
+      "distinct_grantees_as_recorded": 16
+    },
+    {
+      "fiscal_year_ending": 2017,
+      "records": 16,
+      "dollars": 4017700.0,
+      "share_of_dollars_pct_derived": 6.45,
+      "distinct_grantees_as_recorded": 16
+    },
+    {
+      "fiscal_year_ending": 2018,
+      "records": 17,
+      "dollars": 4187700.0,
+      "share_of_dollars_pct_derived": 6.73,
+      "distinct_grantees_as_recorded": 17
+    },
+    {
+      "fiscal_year_ending": 2019,
+      "records": 25,
+      "dollars": 4421600.0,
+      "share_of_dollars_pct_derived": 7.1,
+      "distinct_grantees_as_recorded": 25
+    },
+    {
+      "fiscal_year_ending": 2020,
+      "records": 25,
+      "dollars": 4307700.0,
+      "share_of_dollars_pct_derived": 6.92,
+      "distinct_grantees_as_recorded": 25
+    },
+    {
+      "fiscal_year_ending": 2021,
+      "records": 17,
+      "dollars": 1898700.0,
+      "share_of_dollars_pct_derived": 3.05,
+      "distinct_grantees_as_recorded": 17
+    },
+    {
+      "fiscal_year_ending": 2022,
+      "records": 15,
+      "dollars": 5771200.0,
+      "share_of_dollars_pct_derived": 9.27,
+      "distinct_grantees_as_recorded": 15
+    },
+    {
+      "fiscal_year_ending": 2023,
+      "records": 13,
+      "dollars": 3362000.0,
+      "share_of_dollars_pct_derived": 5.4,
+      "distinct_grantees_as_recorded": 13
+    },
+    {
+      "fiscal_year_ending": 2024,
+      "records": 11,
+      "dollars": 3287700.0,
+      "share_of_dollars_pct_derived": 5.28,
+      "distinct_grantees_as_recorded": 11
+    },
+    {
+      "fiscal_year_ending": 2025,
+      "records": 11,
+      "dollars": 3514500.0,
+      "share_of_dollars_pct_derived": 5.65,
+      "distinct_grantees_as_recorded": 11
+    },
+    {
+      "fiscal_year_ending": 2026,
+      "records": 11,
+      "dollars": 3549500.0,
+      "share_of_dollars_pct_derived": 5.7,
+      "distinct_grantees_as_recorded": 11
+    }
+  ],
+  "distinct_grantee_names_as_recorded": 62,
+  "grantees_with_single_record": 22,
+  "grantees_with_multiple_records": 40,
+  "repeat_grantee_dollars": 57356200.0,
+  "top_grantees": [
+    {
+      "grantee_name_as_recorded": "Regional Transportation Authority",
+      "records": 18,
+      "dollars": 29939400.0,
+      "share_of_dollars_pct_derived": 48.09,
+      "distinct_fiscal_years": 18,
+      "fy_min": 2009,
+      "fy_max": 2026
+    },
+    {
+      "grantee_name_as_recorded": "Nashville Area Chamber of Commerce Partnership 2020",
+      "records": 11,
+      "dollars": 3350000.0,
+      "share_of_dollars_pct_derived": 5.38,
+      "distinct_fiscal_years": 11,
+      "fy_min": 2012,
+      "fy_max": 2022
+    },
+    {
+      "grantee_name_as_recorded": "Adventure Science Center",
+      "records": 18,
+      "dollars": 2825000.0,
+      "share_of_dollars_pct_derived": 4.54,
+      "distinct_fiscal_years": 18,
+      "fy_min": 2009,
+      "fy_max": 2026
+    },
+    {
+      "grantee_name_as_recorded": "Mental Health Co-op",
+      "records": 1,
+      "dollars": 2508000.0,
+      "share_of_dollars_pct_derived": 4.03,
+      "distinct_fiscal_years": 1,
+      "fy_min": 2022,
+      "fy_max": 2022
+    },
+    {
+      "grantee_name_as_recorded": "Nashville State Community College Foundation",
+      "records": 3,
+      "dollars": 2250000.0,
+      "share_of_dollars_pct_derived": 3.61,
+      "distinct_fiscal_years": 3,
+      "fy_min": 2024,
+      "fy_max": 2026
+    },
+    {
+      "grantee_name_as_recorded": "Alignment Nashville",
+      "records": 17,
+      "dollars": 2000000.0,
+      "share_of_dollars_pct_derived": 3.21,
+      "distinct_fiscal_years": 17,
+      "fy_min": 2009,
+      "fy_max": 2026
+    },
+    {
+      "grantee_name_as_recorded": "Nashville Public Education Foundation",
+      "records": 9,
+      "dollars": 1650000.0,
+      "share_of_dollars_pct_derived": 2.65,
+      "distinct_fiscal_years": 9,
+      "fy_min": 2017,
+      "fy_max": 2026
+    },
+    {
+      "grantee_name_as_recorded": "Nashville Conflict Resolution Center",
+      "records": 14,
+      "dollars": 1623800.0,
+      "share_of_dollars_pct_derived": 2.61,
+      "distinct_fiscal_years": 14,
+      "fy_min": 2013,
+      "fy_max": 2026
+    },
+    {
+      "grantee_name_as_recorded": "The Nashville Entrepreneur Center",
+      "records": 10,
+      "dollars": 1575000.0,
+      "share_of_dollars_pct_derived": 2.53,
+      "distinct_fiscal_years": 10,
+      "fy_min": 2013,
+      "fy_max": 2023
+    },
+    {
+      "grantee_name_as_recorded": "Sister Cities of Nashville",
+      "records": 18,
+      "dollars": 1175000.0,
+      "share_of_dollars_pct_derived": 1.89,
+      "distinct_fiscal_years": 18,
+      "fy_min": 2009,
+      "fy_max": 2026
+    },
+    {
+      "grantee_name_as_recorded": "Nashville Civic Design Center",
+      "records": 9,
+      "dollars": 1025000.0,
+      "share_of_dollars_pct_derived": 1.65,
+      "distinct_fiscal_years": 9,
+      "fy_min": 2015,
+      "fy_max": 2023
+    },
+    {
+      "grantee_name_as_recorded": "Nashville Area Chamber of Commerce Partnership 2010",
+      "records": 3,
+      "dollars": 900000.0,
+      "share_of_dollars_pct_derived": 1.45,
+      "distinct_fiscal_years": 3,
+      "fy_min": 2009,
+      "fy_max": 2011
+    },
+    {
+      "grantee_name_as_recorded": "In Full Motion, Inc.",
+      "records": 4,
+      "dollars": 780000.0,
+      "share_of_dollars_pct_derived": 1.25,
+      "distinct_fiscal_years": 4,
+      "fy_min": 2015,
+      "fy_max": 2020
+    },
+    {
+      "grantee_name_as_recorded": "Jefferson Street United Merchants Partnership (JUMP)",
+      "records": 3,
+      "dollars": 750000.0,
+      "share_of_dollars_pct_derived": 1.2,
+      "distinct_fiscal_years": 3,
+      "fy_min": 2014,
+      "fy_max": 2016
+    },
+    {
+      "grantee_name_as_recorded": "Middle Tennessee eHealth Connect",
+      "records": 2,
+      "dollars": 750000.0,
+      "share_of_dollars_pct_derived": 1.2,
+      "distinct_fiscal_years": 2,
+      "fy_min": 2011,
+      "fy_max": 2012
+    },
+    {
+      "grantee_name_as_recorded": "Second Harvest Food Bank of Middle TN",
+      "records": 3,
+      "dollars": 600000.0,
+      "share_of_dollars_pct_derived": 0.96,
+      "distinct_fiscal_years": 3,
+      "fy_min": 2018,
+      "fy_max": 2020
+    },
+    {
+      "grantee_name_as_recorded": "Andrew Jackson Foundation",
+      "records": 5,
+      "dollars": 585000.0,
+      "share_of_dollars_pct_derived": 0.94,
+      "distinct_fiscal_years": 5,
+      "fy_min": 2016,
+      "fy_max": 2020
+    },
+    {
+      "grantee_name_as_recorded": "YWCA of Nashville and Middle TN",
+      "records": 2,
+      "dollars": 550000.0,
+      "share_of_dollars_pct_derived": 0.88,
+      "distinct_fiscal_years": 2,
+      "fy_min": 2022,
+      "fy_max": 2023
+    },
+    {
+      "grantee_name_as_recorded": "NashvilleAchieves",
+      "records": 1,
+      "dollars": 500000.0,
+      "share_of_dollars_pct_derived": 0.8,
+      "distinct_fiscal_years": 1,
+      "fy_min": 2015,
+      "fy_max": 2015
+    },
+    {
+      "grantee_name_as_recorded": "Nashville Sports Council, Inc.",
+      "records": 4,
+      "dollars": 450000.0,
+      "share_of_dollars_pct_derived": 0.72,
+      "distinct_fiscal_years": 4,
+      "fy_min": 2009,
+      "fy_max": 2012
+    }
+  ],
+  "max_records_per_grantee": 18,
+  "median_amount": 100000.0,
+  "amount_null": 0,
+  "amount_zero": 0,
+  "amount_negative": 0,
+  "checks_match_stats": {
+    "total_records": true,
+    "total_amount": true,
+    "fiscal_year_range": true,
+    "by_fiscal_year": true,
+    "distinct_grantees": true,
+    "single": true,
+    "multi": true,
+    "repeat_dollars": true,
+    "top_grantees": true,
+    "max_records": true,
+    "median": true,
+    "null_zero_neg": true
+  },
+  "all_match": true
+}

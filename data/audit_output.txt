@@ -1,0 +1,218 @@
+Rows: 268
+Columns: ['OBJECTID', 'Fiscal_Year_Ending', 'Grantee_Name', 'Amount', 'Description_of_Service']
+
+Empty/null counts per field (empty string after CSV read):
+  OBJECTID: 0
+  Fiscal_Year_Ending: 0
+  Grantee_Name: 0
+  Amount: 0
+  Description_of_Service: 6
+
+Amount sentinel handling:
+  null count: 0
+  zero count: 0
+  negative count: 0
+  positive count: 268
+  Rule: Amount nulls are treated as unknown, excluded from dollar totals and from amount denominators, and counted above. Zero and negative amounts, if any, are reported as recorded, not mapped into any bucket. No rate in this brief uses Amount as a denominator; shares are dollars divided by total recorded dollars (same unit: dollars/dollars) or records divided by records.
+
+Counter of all unique values for every categorical column used in grouping/filtering:
+  Fiscal_Year_Ending: 18 unique values
+    '2019': 25
+    '2020': 25
+    '2015': 19
+    '2018': 17
+    '2021': 17
+    '2016': 16
+    '2017': 16
+    '2022': 15
+    '2011': 14
+    '2014': 14
+    '2013': 13
+    '2023': 13
+    '2012': 12
+    '2024': 11
+    '2025': 11
+    '2026': 11
+    '2009': 10
+    '2010': 9
+  Grantee_Name: 62 unique values
+    'Nashville Humane Association': 18
+    'Regional Transportation Authority': 18
+    'Adventure Science Center': 18
+    'Sister Cities of Nashville': 18
+    'Nashville Symphony Association': 18
+    'Alignment Nashville': 17
+    'Nashville Conflict Resolution Center': 14
+    'Nashville Area Chamber of Commerce Partnership 2020': 11
+    'The Nashville Entrepreneur Center': 10
+    'Nashville Civic Design Center': 9
+    'Nashville Public Education Foundation': 9
+    'Tennessee State University Foundation': 5
+    'Andrew Jackson Foundation': 5
+    'Nashville Sports Council, Inc.': 4
+    'In Full Motion, Inc.': 4
+    'Nashville Education Community & Arts TV': 4
+    'Nashville Business Incubation Center': 4
+    'Nashville Area Chamber of Commerce Partnership 2010': 3
+    'Country Music Foundation': 3
+    'Nashville Area Chamber of Commerce': 3
+    'Conexion Americas': 3
+    "The Ladies' Hermitage Association": 3
+    'Jefferson Street United Merchants Partnership (JUMP)': 3
+    'Second Harvest Food Bank of Middle TN': 3
+    'Nashville Black Chamber of Commerce': 3
+    'Nashville LGBT Chamber of Commerce': 3
+    'Tennessee Latin American Chamber of Commerce': 3
+    'Tennessee State University (TSU) Foundation': 3
+    'Nashville State Community College Foundation': 3
+    'Neighbor 2 Neighbor': 3
+    'Pencil Foundation': 3
+    'Middle Tennessee eHealth Connect': 2
+    'The Nashville Chamber Public Benefit Foundation': 2
+    'The Next Door, Inc.': 2
+    'The Community Foundation of Middle Tennessee, Inc.': 2
+    'Plant the Seed Garden Program': 2
+    'FiftyFoward': 2
+    'Nashville Area Hispanic Chamber of Commerce': 2
+    'Legal Aid Society of Middle TN': 2
+    'YWCA of Nashville and Middle TN': 2
+    'Metropolitan Educational Access Corporation': 1
+    'Americana Music Association': 1
+    'Oasis Center': 1
+    'Oasis Center, Inc.': 1
+    'NashvilleAchieves': 1
+    'Nashville Ballet': 1
+    'Nashville Technology Council': 1
+    'Thistle Farms': 1
+    'Boys & Girls Clubs of Middle Tennessee': 1
+    'Educational Equal Opportunity Group, Inc.': 1
+    'Legal Aid Society of Middle TN & The Cumberlands': 1
+    'Plant the Seed': 1
+    'Bridgeway Connections': 1
+    'FiftyForward': 1
+    'Sexual Assault Center': 1
+    'St Thomas Health Foundation for Safety Net Consortium of Middle Tennessee': 1
+    'Tennessee Immigrant & Refugee Rights Coalition (TIRRC)': 1
+    'Tennessee Justice for Our Neighbors': 1
+    'Nashville Area Hispanic Chamber of Commerce Foundation': 1
+    'Mental Health Co-op': 1
+    'Nashville Area Chamber of Commerce Partnership 2030': 1
+    'Room In The Inn': 1
+  Description_of_Service: 111 unique values
+    'activities to foster economic development and job creation in Davidson County through new employer recruitment, as well as, expansion and retention of existing businesses': 12
+    'offer the citizens of Middle Tennessee choices and alternatives on how they commute to work each day and to coordinate local regional transportation services and coordination of local regional transportation services': 11
+    'a community-wide collaboration in support of school success, children’s health, and success of the community as a whole': 10
+    'services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals.': 10
+    'NCRC provides high-quality affordable mediation services and conflict resolution education to diverse and structurally disadvantaged communities in Nashville.': 10
+    'services to promote world peace and cultural understanding and tolerance through citizen diplomacy initiatives, one citizen, one community at a time': 10
+    'providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us.': 8
+    'educational, professional, and cultural exchange programs, events and educational activities to promote world peace, cultural understanding, and tolerance': 7
+    "elevate the quality of Nashville's built environment and to promote public participation in the creation of a more beautiful and functional city for all.": 7
+    '': 6
+    'an alternate facility that is accessible and convenient for Davidson County residents to relinquish pets for rehoming': 5
+    'connecting entrepreneurs with critical resources to accelerate business creation and growth': 5
+    'services to preserve the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of President Andrew Jackson': 5
+    'ensuring a citywide strategy is in place that puts Nashville on a clear pathway to increasing third grade literacy': 5
+    'connecting entrepreneurs with critical resources to create, launch and grow companies': 5
+    'inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural li': 5
+    'provides assistance to inner-city at risk youth in achieving the goal of becoming a productive citizen, while empowering these young people with the necessary tools to be successful.': 4
+    'The oversight for these Direct Appropriations were assigned to the Office of Family Safety': 4
+    'citizens of Middle Tennessee choices and alternatives on how to commute to work each day and to coordinate local regional transportation services': 4
+    'exhibitions, programs, and research dedicated to preserving and teaching the history of country music': 3
+    'musical performance and educational programs': 3
+    'achieving the highest standard for excellence in musical performance and educational programming, while engaging the community, enriching audiences, and shaping cultural life': 3
+    'promotion and support of Tennessee State University activities': 3
+    'provides educational program that shapes community and school gardens into outdoor classrooms to educate and empower under-resourced young people': 3
+    'services to enrich the lives of adults ages 50+ by providing pathways to health, well-being and lifelong learning': 3
+    'feeding hungry people and working to solve hunger issues in the community we serve': 3
+    'is to foster cultural appreciation, educational, social and economic  advancement, and business success and to create access to higher education and  entrepreneurial opportunities for our growing youth and adult Hispanic  populations in Tennessee': 3
+    'to cultivate the growth and development of small businesses through one-on-one support, mentoring, programs, and classes.': 3
+    'provide residents and neghborhood organizations with tools to improve the quality of life within the neighborhood': 3
+    'links community resources to Metro Nashville Public Schools (MNPS) to help young people achieve academic success and prepare for life.': 3
+    'business support and enhancement services in Davidson County and Middle Tennessee': 2
+    'services that attract and promote professional and  amateur sporting events in the region': 2
+    'choices and alternatives for communters on how they commute to work each day and coordination of local regional transportation services': 2
+    "community-wide collaboration in support of school success, children's health, and the success of the community as a whole": 2
+    'interactive education inspiring visitors of all ages to learn about science, technology, engineering, math and health': 2
+    'promotion and support of literary, scientific, educational, scholarship, research, charitable and development purposes and goals at Tennessee State University': 2
+    'providing activities designed to ignite curiosity and inspire the lifelong discovery of science': 2
+    'services that assist Latino families assimilate into life in Middle Tennessee through programs focused on Social, Economic and Civil Integration': 2
+    'the preservation of the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of Jackson': 2
+    'the Victim Offender Reconciliation Program (VORP) - mediation programs conducted in Court settings': 2
+    'providing activities designed to ignite curiosity and inspire the lifelong discovery of science.': 2
+    'JUMP is a full service organization that serves Jefferson Street and the surrounding community through advocacy, commerce and development that respects its culture and heritage.': 2
+    'to empower and encourage prosperity for African-American businesses in the Greater Nashville Area to Connect, Learn, Grow, and Prosper.': 2
+    'advancing common business interests, economic growth, and equality in the workplace by providing education, networking, and community building programs and opportunities for the LGBT community': 2
+    'inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural life': 2
+    'to provides leadership and resources to members and partners by creating enhanced economic and educational opportunities to connect the Latino business community with greater Tennessee and beyond': 2
+    'the promotion and support of Tennessee State University activities': 2
+    'The oversight for these Direct Appropriations were assigned to the Planning Commission': 2
+    ' to ensure that all Metro Nashville Public Schools students meet their unique potential bye mobilizing strategic partners to challenge and address systemic barriers in order to equitably impact the growth, development and academic achievement of each Metr': 2
+    "focuses on identifying challenges and advancing evidence-based solutions so all children can thrive in Nashville's public schools.": 2
+    'to provide quality education, remove financial barriers, and empower students at Nashville State to achieve their goals by ensuring that every student who enrolls at Nashville State has access to a comprehensive system of supportive resources that removes': 2
+    "community-wide collaboration in support of Metro Nashville Public School's strategic plan to improve student achievement": 1
+    'cost-effectuve transportation services to commuters': 1
+    'education programs for children and their families': 1
+    'educational and arts-based programming to complement and support educational and artistic opportunities in Nashville': 1
+    'The goal of MTeHC is to electronically connect area hospitals, clinics, and physician offices throughout Davidson County, to exchange pertinent healthcare information in a secure and cost effective manner.': 1
+    "business support and recuirtment resources in Davidson County and Middle Tennessee to foster the region's economic potential and prosperity": 1
+    'facilitating community leadership to create economic prosperity': 1
+    'identifying problems and creating workable solutions in the areas of poverty, homelessness and workforce development by coordinating cooperative efforts with business, government, community leaders, non-profits and other entities': 1
+    'providing a forum for the advocacy of Americana music and to promote public awareness of the genre to support the creative and economic viability of professionals in this field.': 1
+    'services that attract and promote professional and amateur sporting events in the region': 1
+    'activities designed to increase the public understanding of science and technology': 1
+    'activities to foster economic development and job creation in Davidson County through employer recruitment, retention, and expansion efforts': 1
+    'assistance in identifying problems and creating workable solutions in the areas of poverty, homelessness and workforce development': 1
+    'programs to educate, engage and enrich people of all ages through music': 1
+    'services that electronically connect area hospitals, clinics, and physician offices throughout Nashville-Davidson County to exchange pertinent healthcare information in a secure and cost effective manner': 1
+    'services that foster the growth of the music industry by supporting existing, start-up or relocating music industry businesses and pursuing music-related visitor and convention business': 1
+    'services to attract and promote professional and amateur sporting events to positively impact the economy and quality of life of the Greater Nashville area': 1
+    'to provide community-wide collaboration in support of school success, children’s health, and success of the community as a whole': 1
+    'JUMP is a full service organization that serves Jefferson Street and the surrounding community through advaocacy, commerce and development that respects its culture and heritage.': 1
+    'serves for finding responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals.': 1
+    'services that help youth grow, thrive and create positive change in their lives and in our community.  Oasis Center provides these three primary program areas: Crisis and Residential Services, Youth Engagement & Action, and Oasis College Connection': 1
+    'services that assist Latino families realize their aspirations for social and economic advancement by promoting their integration into all aspects of life in Middle Tennessee.': 1
+    'is dedicated to equipping women to develop lives of wholeness and hope': 1
+    'is for the provision of finding responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals,': 1
+    'NCRC uses qualified volunteer mediators to provide mediation programs (including Victim-Offender Mediation for Adults and Juveniles, among other programs) to residents of Metro Nashville-Davidson County as referred by General Sessions Civil, Criminal, and Juvenile Court, as well as community mediations (from outside the court system) requested by low-income residents of Metro Nashville-Davidson County.': 1
+    'Provide arts, education, and community television programming to Nashville community; to teach persons interested how to produce a TV show do it, provide them resources, and assist them to broadcast the shows.': 1
+    'support efforts to preserve the home place of Andrew Jackson, to create learning opportunities, and to inspire citizenship through experiencing the life and unique impact of President Andrew Jackson': 1
+    'that help youth grow, thrive and create positive change in their lives and in our community.  Oasis Center provides these three primary program areas: Crisis and Residential Services, Youth Engagement & Action, and Oasis College Connection': 1
+    'tnAchieves offers last dollar scholarships along with mentoring program in 26 counties in Tennessee with the hope to provide first-generation, low income students the opportunity to pursue an education beyond high school.': 1
+    'create, perform, teach and promote dance as an essential and inspiring element of our community.': 1
+    'help Nashville households without access to broad band service realize the full potential of the digital broadband age, and obtain this benefit through an efficient and well-run program respectful of user dignity and the public/private resources': 1
+    'inspires, entertains, and educates through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming, while engaging the community, enriching audiences, and shaping cultural life.': 1
+    'is dedicated to invest in building the pathways for future technology professionals by developing problem solvers and creative thinkers.': 1
+    'NCRC uses qualified volunteer mediators to provide mediation programs (including Victim-Offender Mediation for Adults and Juveniles, among other programs) to residents of Metro Nashville-Davidson County as referred by General Sessions Civil, Criminal, and': 1
+    'services to equip women impacted by addiction, mental illness, trauma and/or incarceration to develop lives of wholeness and hope': 1
+    'services to promote world peace and cultural understanding and tolerance through citizen diplomacy initatives, one citizen, one community at a time': 1
+    'committed to help women healing from trafficking, prostitution, and addiction through education,  training and employment activities': 1
+    'ensuring a citywide strategy is in place that puts Nashville on a clear pathway to increasing third grade literacy.': 1
+    'exposes viewers to arts and education programming and teaches people who want to have a TV show how to do it, welcomes them as members to use NECAT studio and cameras, and broadcast the shows they create on one of the three TV channels: arts, education, a': 1
+    'inspires, entertains, and educates through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural life.': 1
+    'through the Nashville Digital Inclusion Fund seeks to help youth, New Americans, unemployed or underemployed Nashvillians, seniors, and the medically fragile, by providing these families and individuals the tools they need to succeed in education, employm': 1
+    'providing activities open every mind  to the wonders of science and technology, fostering a better understanding of ourselves and the world around us.': 1
+    'exposing viewers to arts and education programming and teaches people who want to have a TV show how to do it, welcomes them as members to use NECAT studio and cameras, and broadcast the shows they create on one of the three TV channels: arts, education, and community access.': 1
+    'inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community, enriching audiences, and shaping cultural life.': 1
+    'services to enable all young people especially those who need us most, to reach their full potential as productive, caring, and responsible citizens': 1
+    'to invest in students, create meaningful experiences and provide positive pathways for success to improve the students’ quality of life.': 1
+    'is for the provision of free legal assistance to residents in Davidson County who are domestic violence victims': 1
+    'exposing viewers to arts and education programming and teaches people who want to have a TV show how to do it, welcomes them as members to use NECAT studio and cameras, and broadcast the shows they create on one of the three TV channels: arts, education, and community access': 1
+    'helping our neighbors through crisis by guiding them to self-sufficiency.': 1
+    'provides therapy, advocate services and prevention programs to survivors of sexual abuse and sexual violence.': 1
+    'is to make Middle Tennessee Healthier by bringing together health care providers, public sector agencies, academia, and community-based organizations to advocate, build capacity, and coordinate efforts to improve the health of the medically underserved.': 1
+    'community organizing community and leadership development to utilize an empowerment model of service delivery that provides immigrants with the resources and tools needed to overcome immediate barriers, connect with leadership development opportunities, and engage in designing and executing campaigns that remove systemic barriers to immigrant integration': 1
+    'provides free or sliding scale immigration legal services to Nashville newcomers': 1
+    'The oversight for these Direct Appropriations were assigned to the Health Department': 1
+    'providing activities that opens every mind to the wonders of science and technology, fostering a better understanding of ourselves and the world around us': 1
+    'to cultivate the growth and development of small businesses through one-on-one support, mentoring, programs, and classes': 1
+    'services to find responsible homes for pets, controlling pet overpopulation and promoting the humane treatment of animals': 1
+    'inspiring, entertaining, and education through music. The orchestra is committed to achieving the highest standard for excellence in musical performance and educational programming while engaging the community,enriching audiences, and shaping cultural life': 1
+    'The oversight for these Direct Appropriations were assigned to Social Services': 1
+    'is for the provision of Nashville GRAD,': 1
+
+Fiscal_Year_Ending values are used exactly as recorded; no hardcoded categorical filter is applied to Grantee_Name or Description_of_Service in the core stats. Service grouping in build_stats uses transparent keyword rules stated in methods, applied to Description_of_Service text, with an 'Other / not matched by keyword rules' remainder so categories are exhaustive.
+
+Numerator/denominator unit agreement: shares of dollars = dollars / total dollars; shares of records = records / total records (268); shares of grantees = grantees / distinct recorded grantee names. No mixed units.
+Joins: NONE. No dataset join is performed in the core analysis. Comparison figures from earlier Machine Readable briefs are quoted with their own scopes and dates and are never summed with this dataset's total.
+Join hygiene: not applicable - no spatial or relational join; no cross-street snapping; physical scale is 268 award records and distinct recorded grantee names, reported as records/names, not organizations merged.
