@@ -39,3 +39,6 @@ README dependency list matches the code's actual imports: requests (code/pull_da
 - Small counts: percentages carry underlying counts; the public safety and justice keyword group (2 records, $150,000) is flagged at the finding, and single-record grantees are reported with a count of 1 (for example Mental Health Co-op, $2,508,000, 1 record).
 - Official definitions: "direct appropriation awards" is the dataset's own published name; Fiscal_Year_Ending and Grantee_Name are the table's own fields, used as recorded.
 - Layering admission test: the federal grants, state grants, and vendor payments packages are quoted only because without them the brief could not place Metro's own discretionary awards separately from intergovernmental and vendor money, which is part of the recorded thesis. No other layer was added, and no totals are combined across scopes.
+
+## Parent QA chart repair (2026-12-28)
+The top-grantees chart's longest bar label sat at the frame edge in the first render; code/charts.py was patched (x-limit factor 1.32 to 1.50), all charts regenerated, and the top-grantees chart was viewed clean by the parent run before publication. All bar values unchanged.
